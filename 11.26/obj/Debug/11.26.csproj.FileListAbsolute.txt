@@ -1,0 +1,7 @@
+J:\12.osztaly\C-eles\11.26\bin\Debug\11.26.exe.config
+J:\12.osztaly\C-eles\11.26\bin\Debug\11.26.exe
+J:\12.osztaly\C-eles\11.26\bin\Debug\11.26.pdb
+J:\12.osztaly\C-eles\11.26\obj\Debug\11.26.csproj.AssemblyReference.cache
+J:\12.osztaly\C-eles\11.26\obj\Debug\11.26.csproj.CoreCompileInputs.cache
+J:\12.osztaly\C-eles\11.26\obj\Debug\11.26.exe
+J:\12.osztaly\C-eles\11.26\obj\Debug\11.26.pdb
