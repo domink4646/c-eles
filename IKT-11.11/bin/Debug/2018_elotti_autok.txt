@@ -1,0 +1,96 @@
+Rendszám: VWX-234, BMW - 320d 2016 évjárat (Diesel) 208000 km
+Rendszám: AAA-022, BMW - 3 Series 2009 évjárat (Diesel) 192218 km
+Rendszám: AAA-037, BMW - 3 Series 2012 évjárat (Diesel) 81003 km
+Rendszám: AAA-052, BMW - 3 Series 2015 évjárat (Diesel) 199788 km
+Rendszám: AAA-112, BMW - 3 Series 2010 évjárat (Diesel) 214928 km
+Rendszám: AAA-127, BMW - 3 Series 2013 évjárat (Diesel) 103713 km
+Rendszám: AAA-142, BMW - 3 Series 2016 évjárat (Diesel) 222498 km
+Rendszám: GHI-789, Ford - Focus 2012 évjárat (Benzin) 245000 km
+Rendszám: AAA-003, Ford - Focus 2012 évjárat (LPG) 41757 km
+Rendszám: AAA-018, Ford - Focus 2015 évjárat (LPG) 160542 km
+Rendszám: AAA-078, Ford - Focus 2010 évjárat (LPG) 175682 km
+Rendszám: AAA-093, Ford - Focus 2013 évjárat (LPG) 64467 km
+Rendszám: AAA-108, Ford - Focus 2016 évjárat (LPG) 183252 km
+Rendszám: AAA-006, Honda - Civic 2016 évjárat (Elektromos) 65514 km
+Rendszám: AAA-051, Honda - Civic 2008 évjárat (Elektromos) 191869 km
+Rendszám: AAA-066, Honda - Civic 2011 évjárat (Elektromos) 80654 km
+Rendszám: AAA-081, Honda - Civic 2014 évjárat (Elektromos) 199439 km
+Rendszám: AAA-096, Honda - Civic 2017 évjárat (Elektromos) 88224 km
+Rendszám: AAA-141, Honda - Civic 2009 évjárat (Elektromos) 214579 km
+Rendszám: AAA-039, Hyundai - i30 2009 évjárat (Hybrid) 96841 km
+Rendszám: AAA-054, Hyundai - i30 2012 évjárat (Hybrid) 215626 km
+Rendszám: AAA-069, Hyundai - i30 2015 évjárat (Hybrid) 104411 km
+Rendszám: AAA-129, Hyundai - i30 2010 évjárat (Hybrid) 119551 km
+Rendszám: AAA-144, Hyundai - i30 2013 évjárat (Hybrid) 238336 km
+Rendszám: AAA-010, Kia - Ceed 2010 évjárat (Benzin) 97190 km
+Rendszám: AAA-025, Kia - Ceed 2013 évjárat (Benzin) 215975 km
+Rendszám: AAA-040, Kia - Ceed 2016 évjárat (Benzin) 104760 km
+Rendszám: AAA-085, Kia - Ceed 2008 évjárat (Benzin) 231115 km
+Rendszám: AAA-100, Kia - Ceed 2011 évjárat (Benzin) 119900 km
+Rendszám: AAA-115, Kia - Ceed 2014 évjárat (Benzin) 238685 km
+Rendszám: AAA-130, Kia - Ceed 2017 évjárat (Benzin) 127470 km
+Rendszám: AAA-027, Mazda - Mazda 3 2010 évjárat (Diesel) 231813 km
+Rendszám: AAA-042, Mazda - Mazda 3 2013 évjárat (Diesel) 120598 km
+Rendszám: AAA-057, Mazda - Mazda 3 2016 évjárat (Diesel) 239383 km
+Rendszám: AAA-102, Mazda - Mazda 3 2008 évjárat (Diesel) 135738 km
+Rendszám: AAA-117, Mazda - Mazda 3 2011 évjárat (Diesel) 24523 km
+Rendszám: AAA-132, Mazda - Mazda 3 2014 évjárat (Diesel) 143308 km
+Rendszám: AAA-147, Mazda - Mazda 3 2017 évjárat (Diesel) 32093 km
+Rendszám: AAA-044, Nissan - Qashqai 2010 évjárat (Hybrid) 136436 km
+Rendszám: AAA-059, Nissan - Qashqai 2013 évjárat (Hybrid) 25221 km
+Rendszám: AAA-074, Nissan - Qashqai 2016 évjárat (Hybrid) 144006 km
+Rendszám: AAA-119, Nissan - Qashqai 2008 évjárat (Hybrid) 40361 km
+Rendszám: AAA-134, Nissan - Qashqai 2011 évjárat (Hybrid) 159146 km
+Rendszám: AAA-149, Nissan - Qashqai 2014 évjárat (Hybrid) 47931 km
+Rendszám: PQR-678, Opel - Astra 2017 évjárat (LPG) 163400 km
+Rendszám: AAA-005, Opel - Astra 2009 évjárat (Benzin) 57595 km
+Rendszám: AAA-020, Opel - Astra 2012 évjárat (Benzin) 176380 km
+Rendszám: AAA-035, Opel - Astra 2015 évjárat (Benzin) 65165 km
+Rendszám: AAA-095, Opel - Astra 2010 évjárat (Benzin) 80305 km
+Rendszám: AAA-110, Opel - Astra 2013 évjárat (Benzin) 199090 km
+Rendszám: AAA-125, Opel - Astra 2016 évjárat (Benzin) 87875 km
+Rendszám: AAA-013, Peugeot - 308 2014 évjárat (LPG) 120947 km
+Rendszám: AAA-028, Peugeot - 308 2017 évjárat (LPG) 239732 km
+Rendszám: AAA-073, Peugeot - 308 2009 évjárat (LPG) 136087 km
+Rendszám: AAA-088, Peugeot - 308 2012 évjárat (LPG) 24872 km
+Rendszám: AAA-103, Peugeot - 308 2015 évjárat (LPG) 143657 km
+Rendszám: FGH-222, Renault - Clio 2011 évjárat (Diesel) 229000 km
+Rendszám: AAA-011, Renault - Clio 2017 évjárat (Elektromos) 105109 km
+Rendszám: AAA-056, Renault - Clio 2009 évjárat (Elektromos) 231464 km
+Rendszám: AAA-071, Renault - Clio 2012 évjárat (Elektromos) 120249 km
+Rendszám: AAA-086, Renault - Clio 2015 évjárat (Elektromos) 239034 km
+Rendszám: AAA-146, Renault - Clio 2010 évjárat (Elektromos) 24174 km
+Rendszám: AAA-034, Skoda - Octavia 2008 évjárat (Hybrid) 57246 km
+Rendszám: AAA-049, Skoda - Octavia 2011 évjárat (Hybrid) 176031 km
+Rendszám: AAA-064, Skoda - Octavia 2014 évjárat (Hybrid) 64816 km
+Rendszám: AAA-079, Skoda - Octavia 2017 évjárat (Hybrid) 183601 km
+Rendszám: AAA-124, Skoda - Octavia 2009 évjárat (Hybrid) 79956 km
+Rendszám: AAA-139, Skoda - Octavia 2012 évjárat (Hybrid) 198741 km
+Rendszám: YZA-567, Suzuki - Swift 2014 évjárat (Benzin) 134500 km
+Rendszám: AAA-008, Suzuki - Swift 2013 évjárat (LPG) 81352 km
+Rendszám: AAA-023, Suzuki - Swift 2016 évjárat (LPG) 200137 km
+Rendszám: AAA-068, Suzuki - Swift 2008 évjárat (LPG) 96492 km
+Rendszám: AAA-083, Suzuki - Swift 2011 évjárat (LPG) 215277 km
+Rendszám: AAA-098, Suzuki - Swift 2014 évjárat (LPG) 104062 km
+Rendszám: AAA-113, Suzuki - Swift 2017 évjárat (LPG) 222847 km
+Rendszám: ABC-123, Toyota - Corolla 2015 évjárat (Benzin) 187500 km
+Rendszám: AAA-001, Toyota - Corolla 2015 évjárat (Elektromos) 25919 km
+Rendszám: AAA-061, Toyota - Corolla 2010 évjárat (Elektromos) 41059 km
+Rendszám: AAA-076, Toyota - Corolla 2013 évjárat (Elektromos) 159844 km
+Rendszám: AAA-091, Toyota - Corolla 2016 évjárat (Elektromos) 48629 km
+Rendszám: AAA-136, Toyota - Corolla 2008 évjárat (Elektromos) 174984 km
+Rendszám: AAA-017, Volkswagen - Golf 2008 évjárat (Diesel) 152623 km
+Rendszám: AAA-032, Volkswagen - Golf 2011 évjárat (Diesel) 41408 km
+Rendszám: AAA-047, Volkswagen - Golf 2014 évjárat (Diesel) 160193 km
+Rendszám: AAA-062, Volkswagen - Golf 2017 évjárat (Diesel) 48978 km
+Rendszám: AAA-107, Volkswagen - Golf 2009 évjárat (Diesel) 175333 km
+Rendszám: AAA-122, Volkswagen - Golf 2012 évjárat (Diesel) 64118 km
+Rendszám: AAA-137, Volkswagen - Golf 2015 évjárat (Diesel) 182903 km
+Rendszám: AAA-015, Volvo - V40 2011 évjárat (Benzin) 136785 km
+Rendszám: AAA-030, Volvo - V40 2014 évjárat (Benzin) 25570 km
+Rendszám: AAA-045, Volvo - V40 2017 évjárat (Benzin) 144355 km
+Rendszám: AAA-090, Volvo - V40 2009 évjárat (Benzin) 40710 km
+Rendszám: AAA-105, Volvo - V40 2012 évjárat (Benzin) 159495 km
+Rendszám: AAA-120, Volvo - V40 2015 évjárat (Benzin) 48280 km
+
+A forrásban szereplő 2018 előtti autók száma: 94

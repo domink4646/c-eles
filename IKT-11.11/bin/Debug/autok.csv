@@ -1,0 +1,163 @@
+rendszam;marka;modell;gyartasiEv;uzemanyag;kilometerOra
+ABC-123;Toyota;Corolla;2015;Benzin;187500
+DEF-456;Volkswagen;Golf;2019;Diesel;122000
+GHI-789;Ford;Focus;2012;Benzin;245000
+JKL-012;Skoda;Octavia;2021;Diesel;68500
+MNO-345;Tesla;Model 3;2022;Elektromos;43200
+PQR-678;Opel;Astra;2017;LPG;163400
+STU-901;Honda;Civic;2020;Benzin;91000
+VWX-234;BMW;320d;2016;Diesel;208000
+YZA-567;Suzuki;Swift;2014;Benzin;134500
+BCD-890;Hyundai;i30;2018;Hybrid;77700
+CDE-111;Kia;Ceed;2023;Hybrid;21500
+FGH-222;Renault;Clio;2011;Diesel;229000
+AAA-001;Toyota;Corolla;2015;Elektromos;25919
+AAA-002;Volkswagen;Golf;2022;Diesel;33838
+AAA-003;Ford;Focus;2012;LPG;41757
+AAA-004;Skoda;Octavia;2019;Hybrid;49676
+AAA-005;Opel;Astra;2009;Benzin;57595
+AAA-006;Honda;Civic;2016;Elektromos;65514
+AAA-007;BMW;3 Series;2023;Diesel;73433
+AAA-008;Suzuki;Swift;2013;LPG;81352
+AAA-009;Hyundai;i30;2020;Hybrid;89271
+AAA-010;Kia;Ceed;2010;Benzin;97190
+AAA-011;Renault;Clio;2017;Elektromos;105109
+AAA-012;Mazda;Mazda 3;2024;Diesel;113028
+AAA-013;Peugeot;308;2014;LPG;120947
+AAA-014;Nissan;Qashqai;2021;Hybrid;128866
+AAA-015;Volvo;V40;2011;Benzin;136785
+AAA-016;Toyota;Corolla;2018;Elektromos;144704
+AAA-017;Volkswagen;Golf;2008;Diesel;152623
+AAA-018;Ford;Focus;2015;LPG;160542
+AAA-019;Skoda;Octavia;2022;Hybrid;168461
+AAA-020;Opel;Astra;2012;Benzin;176380
+AAA-021;Honda;Civic;2019;Elektromos;184299
+AAA-022;BMW;3 Series;2009;Diesel;192218
+AAA-023;Suzuki;Swift;2016;LPG;200137
+AAA-024;Hyundai;i30;2023;Hybrid;208056
+AAA-025;Kia;Ceed;2013;Benzin;215975
+AAA-026;Renault;Clio;2020;Elektromos;223894
+AAA-027;Mazda;Mazda 3;2010;Diesel;231813
+AAA-028;Peugeot;308;2017;LPG;239732
+AAA-029;Nissan;Qashqai;2024;Hybrid;247651
+AAA-030;Volvo;V40;2014;Benzin;25570
+AAA-031;Toyota;Corolla;2021;Elektromos;33489
+AAA-032;Volkswagen;Golf;2011;Diesel;41408
+AAA-033;Ford;Focus;2018;LPG;49327
+AAA-034;Skoda;Octavia;2008;Hybrid;57246
+AAA-035;Opel;Astra;2015;Benzin;65165
+AAA-036;Honda;Civic;2022;Elektromos;73084
+AAA-037;BMW;3 Series;2012;Diesel;81003
+AAA-038;Suzuki;Swift;2019;LPG;88922
+AAA-039;Hyundai;i30;2009;Hybrid;96841
+AAA-040;Kia;Ceed;2016;Benzin;104760
+AAA-041;Renault;Clio;2023;Elektromos;112679
+AAA-042;Mazda;Mazda 3;2013;Diesel;120598
+AAA-043;Peugeot;308;2020;LPG;128517
+AAA-044;Nissan;Qashqai;2010;Hybrid;136436
+AAA-045;Volvo;V40;2017;Benzin;144355
+AAA-046;Toyota;Corolla;2024;Elektromos;152274
+AAA-047;Volkswagen;Golf;2014;Diesel;160193
+AAA-048;Ford;Focus;2021;LPG;168112
+AAA-049;Skoda;Octavia;2011;Hybrid;176031
+AAA-050;Opel;Astra;2018;Benzin;183950
+AAA-051;Honda;Civic;2008;Elektromos;191869
+AAA-052;BMW;3 Series;2015;Diesel;199788
+AAA-053;Suzuki;Swift;2022;LPG;207707
+AAA-054;Hyundai;i30;2012;Hybrid;215626
+AAA-055;Kia;Ceed;2019;Benzin;223545
+AAA-056;Renault;Clio;2009;Elektromos;231464
+AAA-057;Mazda;Mazda 3;2016;Diesel;239383
+AAA-058;Peugeot;308;2023;LPG;247302
+AAA-059;Nissan;Qashqai;2013;Hybrid;25221
+AAA-060;Volvo;V40;2020;Benzin;33140
+AAA-061;Toyota;Corolla;2010;Elektromos;41059
+AAA-062;Volkswagen;Golf;2017;Diesel;48978
+AAA-063;Ford;Focus;2024;LPG;56897
+AAA-064;Skoda;Octavia;2014;Hybrid;64816
+AAA-065;Opel;Astra;2021;Benzin;72735
+AAA-066;Honda;Civic;2011;Elektromos;80654
+AAA-067;BMW;3 Series;2018;Diesel;88573
+AAA-068;Suzuki;Swift;2008;LPG;96492
+AAA-069;Hyundai;i30;2015;Hybrid;104411
+AAA-070;Kia;Ceed;2022;Benzin;112330
+AAA-071;Renault;Clio;2012;Elektromos;120249
+AAA-072;Mazda;Mazda 3;2019;Diesel;128168
+AAA-073;Peugeot;308;2009;LPG;136087
+AAA-074;Nissan;Qashqai;2016;Hybrid;144006
+AAA-075;Volvo;V40;2023;Benzin;151925
+AAA-076;Toyota;Corolla;2013;Elektromos;159844
+AAA-077;Volkswagen;Golf;2020;Diesel;167763
+AAA-078;Ford;Focus;2010;LPG;175682
+AAA-079;Skoda;Octavia;2017;Hybrid;183601
+AAA-080;Opel;Astra;2024;Benzin;191520
+AAA-081;Honda;Civic;2014;Elektromos;199439
+AAA-082;BMW;3 Series;2021;Diesel;207358
+AAA-083;Suzuki;Swift;2011;LPG;215277
+AAA-084;Hyundai;i30;2018;Hybrid;223196
+AAA-085;Kia;Ceed;2008;Benzin;231115
+AAA-086;Renault;Clio;2015;Elektromos;239034
+AAA-087;Mazda;Mazda 3;2022;Diesel;246953
+AAA-088;Peugeot;308;2012;LPG;24872
+AAA-089;Nissan;Qashqai;2019;Hybrid;32791
+AAA-090;Volvo;V40;2009;Benzin;40710
+AAA-091;Toyota;Corolla;2016;Elektromos;48629
+AAA-092;Volkswagen;Golf;2023;Diesel;56548
+AAA-093;Ford;Focus;2013;LPG;64467
+AAA-094;Skoda;Octavia;2020;Hybrid;72386
+AAA-095;Opel;Astra;2010;Benzin;80305
+AAA-096;Honda;Civic;2017;Elektromos;88224
+AAA-097;BMW;3 Series;2024;Diesel;96143
+AAA-098;Suzuki;Swift;2014;LPG;104062
+AAA-099;Hyundai;i30;2021;Hybrid;111981
+AAA-100;Kia;Ceed;2011;Benzin;119900
+AAA-101;Renault;Clio;2018;Elektromos;127819
+AAA-102;Mazda;Mazda 3;2008;Diesel;135738
+AAA-103;Peugeot;308;2015;LPG;143657
+AAA-104;Nissan;Qashqai;2022;Hybrid;151576
+AAA-105;Volvo;V40;2012;Benzin;159495
+AAA-106;Toyota;Corolla;2019;Elektromos;167414
+AAA-107;Volkswagen;Golf;2009;Diesel;175333
+AAA-108;Ford;Focus;2016;LPG;183252
+AAA-109;Skoda;Octavia;2023;Hybrid;191171
+AAA-110;Opel;Astra;2013;Benzin;199090
+AAA-111;Honda;Civic;2020;Elektromos;207009
+AAA-112;BMW;3 Series;2010;Diesel;214928
+AAA-113;Suzuki;Swift;2017;LPG;222847
+AAA-114;Hyundai;i30;2024;Hybrid;230766
+AAA-115;Kia;Ceed;2014;Benzin;238685
+AAA-116;Renault;Clio;2021;Elektromos;246604
+AAA-117;Mazda;Mazda 3;2011;Diesel;24523
+AAA-118;Peugeot;308;2018;LPG;32442
+AAA-119;Nissan;Qashqai;2008;Hybrid;40361
+AAA-120;Volvo;V40;2015;Benzin;48280
+AAA-121;Toyota;Corolla;2022;Elektromos;56199
+AAA-122;Volkswagen;Golf;2012;Diesel;64118
+AAA-123;Ford;Focus;2019;LPG;72037
+AAA-124;Skoda;Octavia;2009;Hybrid;79956
+AAA-125;Opel;Astra;2016;Benzin;87875
+AAA-126;Honda;Civic;2023;Elektromos;95794
+AAA-127;BMW;3 Series;2013;Diesel;103713
+AAA-128;Suzuki;Swift;2020;LPG;111632
+AAA-129;Hyundai;i30;2010;Hybrid;119551
+AAA-130;Kia;Ceed;2017;Benzin;127470
+AAA-131;Renault;Clio;2024;Elektromos;135389
+AAA-132;Mazda;Mazda 3;2014;Diesel;143308
+AAA-133;Peugeot;308;2021;LPG;151227
+AAA-134;Nissan;Qashqai;2011;Hybrid;159146
+AAA-135;Volvo;V40;2018;Benzin;167065
+AAA-136;Toyota;Corolla;2008;Elektromos;174984
+AAA-137;Volkswagen;Golf;2015;Diesel;182903
+AAA-138;Ford;Focus;2022;LPG;190822
+AAA-139;Skoda;Octavia;2012;Hybrid;198741
+AAA-140;Opel;Astra;2019;Benzin;206660
+AAA-141;Honda;Civic;2009;Elektromos;214579
+AAA-142;BMW;3 Series;2016;Diesel;222498
+AAA-143;Suzuki;Swift;2023;LPG;230417
+AAA-144;Hyundai;i30;2013;Hybrid;238336
+AAA-145;Kia;Ceed;2020;Benzin;246255
+AAA-146;Renault;Clio;2010;Elektromos;24174
+AAA-147;Mazda;Mazda 3;2017;Diesel;32093
+AAA-148;Peugeot;308;2024;LPG;40012
+AAA-149;Nissan;Qashqai;2014;Hybrid;47931
+AAA-150;Volvo;V40;2021;Benzin;55850

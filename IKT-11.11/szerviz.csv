@@ -1,0 +1,221 @@
+szervizId;rendszam;datum;muvelet;koltseg;szervizNev
+1;ABC-123;2025-03-12;Olajcsere;42000;GyorsSzerviz
+2;ABC-123;2026-06-18;Fékbetét csere;68000;AutóPont
+3;DEF-456;2025-11-04;Éves átvizsgálás;35000;MárkaSzerviz
+4;DEF-456;2026-07-22;Olajcsere és szűrőcsere;51000;MárkaSzerviz
+5;GHI-789;2024-08-16;Kuplungcsere;185000;AutóPont
+6;GHI-789;2026-09-03;Műszaki vizsga;32000;GyorsSzerviz
+7;JKL-012;2025-12-10;Gumicsere;28000;KerékMester
+8;JKL-012;2027-01-15;Fékellenőrzés;24000;Skoda Szerviz
+9;PQR-678;2026-02-20;Akkumulátor csere;46000;AutóPont
+10;PQR-678;2026-06-05;LPG rendszer ellenőrzés;39000;LPG Centrum
+11;STU-901;2025-05-30;Olajcsere;44000;Honda Szerviz
+12;STU-901;2026-10-12;Klímatöltés;31000;AutóPont
+13;VWX-234;2024-04-08;Futómű javítás;97000;BMW Szerviz
+14;VWX-234;2026-08-19;Olajcsere;62000;BMW Szerviz
+15;YZA-567;2026-05-14;Gumicsere;26000;KerékMester
+16;BCD-890;2026-06-29;Hibrid rendszer ellenőrzés;58000;Hyundai Szerviz
+17;BCD-890;2027-02-11;Olajcsere;47000;GyorsSzerviz
+18;FGH-222;2025-01-17;Vezérműszíj csere;142000;AutóPont
+19;FGH-222;2026-11-07;Műszaki vizsga;30000;MárkaSzerviz
+20;ABC-123;2027-03-21;Gumicsere;29000;KerékMester
+21;AAA-001;2024-01-01;Olajcsere;15000;GyorsSzerviz
+22;AAA-002;2025-08-12;Fékellenőrzés;28789;KerékMester
+23;AAA-003;2026-03-23;Gumicsere;42578;Prémium Autó
+24;AAA-004;2027-10-06;Műszaki vizsga;56367;MárkaSzerviz
+25;AAA-005;2024-05-17;Akkumulátor csere;70156;Városi Szerviz
+26;AAA-006;2025-12-28;Klímaszerviz;83945;AutóPont
+27;AAA-007;2026-07-11;Futómű beállítás;97734;AutoMax
+28;AAA-008;2027-02-22;Szűrőcsere;111523;GyorsSzerviz
+29;AAA-009;2024-09-05;Motor diagnosztika;125312;KerékMester
+30;AAA-010;2025-04-16;Átvizsgálás;139101;Prémium Autó
+31;AAA-011;2026-11-27;Olajcsere;152890;MárkaSzerviz
+32;AAA-012;2027-06-10;Fékellenőrzés;166679;Városi Szerviz
+33;AAA-013;2024-01-21;Gumicsere;180468;AutóPont
+34;AAA-014;2025-08-04;Műszaki vizsga;194257;AutoMax
+35;AAA-015;2026-03-15;Akkumulátor csere;208046;GyorsSzerviz
+36;AAA-016;2027-10-26;Klímaszerviz;221835;KerékMester
+37;AAA-017;2024-05-09;Futómű beállítás;15624;Prémium Autó
+38;AAA-018;2025-12-20;Szűrőcsere;29413;MárkaSzerviz
+39;AAA-019;2026-07-03;Motor diagnosztika;43202;Városi Szerviz
+40;AAA-020;2027-02-14;Átvizsgálás;56991;AutóPont
+41;AAA-021;2024-09-25;Olajcsere;70780;AutoMax
+42;AAA-022;2025-04-08;Fékellenőrzés;84569;GyorsSzerviz
+43;AAA-023;2026-11-19;Gumicsere;98358;KerékMester
+44;AAA-024;2027-06-02;Műszaki vizsga;112147;Prémium Autó
+45;AAA-025;2024-01-13;Akkumulátor csere;125936;MárkaSzerviz
+46;AAA-026;2025-08-24;Klímaszerviz;139725;Városi Szerviz
+47;AAA-027;2026-03-07;Futómű beállítás;153514;AutóPont
+48;AAA-028;2027-10-18;Szűrőcsere;167303;AutoMax
+49;AAA-029;2024-05-01;Motor diagnosztika;181092;GyorsSzerviz
+50;AAA-030;2025-12-12;Átvizsgálás;194881;KerékMester
+51;AAA-031;2026-07-23;Olajcsere;208670;Prémium Autó
+52;AAA-032;2027-02-06;Fékellenőrzés;222459;MárkaSzerviz
+53;AAA-033;2024-09-17;Gumicsere;16248;Városi Szerviz
+54;AAA-034;2025-04-28;Műszaki vizsga;30037;AutóPont
+55;AAA-035;2026-11-11;Akkumulátor csere;43826;AutoMax
+56;AAA-036;2027-06-22;Klímaszerviz;57615;GyorsSzerviz
+57;AAA-037;2024-01-05;Futómű beállítás;71404;KerékMester
+58;AAA-038;2025-08-16;Szűrőcsere;85193;Prémium Autó
+59;AAA-039;2026-03-27;Motor diagnosztika;98982;MárkaSzerviz
+60;AAA-040;2027-10-10;Átvizsgálás;112771;Városi Szerviz
+61;AAA-041;2024-05-21;Olajcsere;126560;AutóPont
+62;AAA-042;2025-12-04;Fékellenőrzés;140349;AutoMax
+63;AAA-043;2026-07-15;Gumicsere;154138;GyorsSzerviz
+64;AAA-044;2027-02-26;Műszaki vizsga;167927;KerékMester
+65;AAA-045;2024-09-09;Akkumulátor csere;181716;Prémium Autó
+66;AAA-046;2025-04-20;Klímaszerviz;195505;MárkaSzerviz
+67;AAA-047;2026-11-03;Futómű beállítás;209294;Városi Szerviz
+68;AAA-048;2027-06-14;Szűrőcsere;223083;AutóPont
+69;AAA-049;2024-01-25;Motor diagnosztika;16872;AutoMax
+70;AAA-050;2025-08-08;Átvizsgálás;30661;GyorsSzerviz
+71;AAA-051;2026-03-19;Olajcsere;44450;KerékMester
+72;AAA-052;2027-10-02;Fékellenőrzés;58239;Prémium Autó
+73;AAA-053;2024-05-13;Gumicsere;72028;MárkaSzerviz
+74;AAA-054;2025-12-24;Műszaki vizsga;85817;Városi Szerviz
+75;AAA-055;2026-07-07;Akkumulátor csere;99606;AutóPont
+76;AAA-056;2027-02-18;Klímaszerviz;113395;AutoMax
+77;AAA-057;2024-09-01;Futómű beállítás;127184;GyorsSzerviz
+78;AAA-058;2025-04-12;Szűrőcsere;140973;KerékMester
+79;AAA-059;2026-11-23;Motor diagnosztika;154762;Prémium Autó
+80;AAA-060;2027-06-06;Átvizsgálás;168551;MárkaSzerviz
+81;AAA-061;2024-01-17;Olajcsere;182340;Városi Szerviz
+82;AAA-062;2025-08-28;Fékellenőrzés;196129;AutóPont
+83;AAA-063;2026-03-11;Gumicsere;209918;AutoMax
+84;AAA-064;2027-10-22;Műszaki vizsga;223707;GyorsSzerviz
+85;AAA-065;2024-05-05;Akkumulátor csere;17496;KerékMester
+86;AAA-066;2025-12-16;Klímaszerviz;31285;Prémium Autó
+87;AAA-067;2026-07-27;Futómű beállítás;45074;MárkaSzerviz
+88;AAA-068;2027-02-10;Szűrőcsere;58863;Városi Szerviz
+89;AAA-069;2024-09-21;Motor diagnosztika;72652;AutóPont
+90;AAA-070;2025-04-04;Átvizsgálás;86441;AutoMax
+91;AAA-071;2026-11-15;Olajcsere;100230;GyorsSzerviz
+92;AAA-072;2027-06-26;Fékellenőrzés;114019;KerékMester
+93;AAA-073;2024-01-09;Gumicsere;127808;Prémium Autó
+94;AAA-074;2025-08-20;Műszaki vizsga;141597;MárkaSzerviz
+95;AAA-075;2026-03-03;Akkumulátor csere;155386;Városi Szerviz
+96;AAA-076;2027-10-14;Klímaszerviz;169175;AutóPont
+97;AAA-077;2024-05-25;Futómű beállítás;182964;AutoMax
+98;AAA-078;2025-12-08;Szűrőcsere;196753;GyorsSzerviz
+99;AAA-079;2026-07-19;Motor diagnosztika;210542;KerékMester
+100;AAA-080;2027-02-02;Átvizsgálás;224331;Prémium Autó
+101;AAA-081;2024-09-13;Olajcsere;18120;MárkaSzerviz
+102;AAA-082;2025-04-24;Fékellenőrzés;31909;Városi Szerviz
+103;AAA-083;2026-11-07;Gumicsere;45698;AutóPont
+104;AAA-084;2027-06-18;Műszaki vizsga;59487;AutoMax
+105;AAA-085;2024-01-01;Akkumulátor csere;73276;GyorsSzerviz
+106;AAA-086;2025-08-12;Klímaszerviz;87065;KerékMester
+107;AAA-087;2026-03-23;Futómű beállítás;100854;Prémium Autó
+108;AAA-088;2027-10-06;Szűrőcsere;114643;MárkaSzerviz
+109;AAA-089;2024-05-17;Motor diagnosztika;128432;Városi Szerviz
+110;AAA-090;2025-12-28;Átvizsgálás;142221;AutóPont
+111;AAA-091;2026-07-11;Olajcsere;156010;AutoMax
+112;AAA-092;2027-02-22;Fékellenőrzés;169799;GyorsSzerviz
+113;AAA-093;2024-09-05;Gumicsere;183588;KerékMester
+114;AAA-094;2025-04-16;Műszaki vizsga;197377;Prémium Autó
+115;AAA-095;2026-11-27;Akkumulátor csere;211166;MárkaSzerviz
+116;AAA-096;2027-06-10;Klímaszerviz;224955;Városi Szerviz
+117;AAA-097;2024-01-21;Futómű beállítás;18744;AutóPont
+118;AAA-098;2025-08-04;Szűrőcsere;32533;AutoMax
+119;AAA-099;2026-03-15;Motor diagnosztika;46322;GyorsSzerviz
+120;AAA-100;2027-10-26;Átvizsgálás;60111;KerékMester
+121;AAA-001;2024-05-09;Olajcsere;73900;Prémium Autó
+122;AAA-002;2025-12-20;Fékellenőrzés;87689;MárkaSzerviz
+123;AAA-003;2026-07-03;Gumicsere;101478;Városi Szerviz
+124;AAA-004;2027-02-14;Műszaki vizsga;115267;AutóPont
+125;AAA-005;2024-09-25;Akkumulátor csere;129056;AutoMax
+126;AAA-006;2025-04-08;Klímaszerviz;142845;GyorsSzerviz
+127;AAA-007;2026-11-19;Futómű beállítás;156634;KerékMester
+128;AAA-008;2027-06-02;Szűrőcsere;170423;Prémium Autó
+129;AAA-009;2024-01-13;Motor diagnosztika;184212;MárkaSzerviz
+130;AAA-010;2025-08-24;Átvizsgálás;198001;Városi Szerviz
+131;AAA-011;2026-03-07;Olajcsere;211790;AutóPont
+132;AAA-012;2027-10-18;Fékellenőrzés;225579;AutoMax
+133;AAA-013;2024-05-01;Gumicsere;19368;GyorsSzerviz
+134;AAA-014;2025-12-12;Műszaki vizsga;33157;KerékMester
+135;AAA-015;2026-07-23;Akkumulátor csere;46946;Prémium Autó
+136;AAA-016;2027-02-06;Klímaszerviz;60735;MárkaSzerviz
+137;AAA-017;2024-09-17;Futómű beállítás;74524;Városi Szerviz
+138;AAA-018;2025-04-28;Szűrőcsere;88313;AutóPont
+139;AAA-019;2026-11-11;Motor diagnosztika;102102;AutoMax
+140;AAA-020;2027-06-22;Átvizsgálás;115891;GyorsSzerviz
+141;AAA-021;2024-01-05;Olajcsere;129680;KerékMester
+142;AAA-022;2025-08-16;Fékellenőrzés;143469;Prémium Autó
+143;AAA-023;2026-03-27;Gumicsere;157258;MárkaSzerviz
+144;AAA-024;2027-10-10;Műszaki vizsga;171047;Városi Szerviz
+145;AAA-025;2024-05-21;Akkumulátor csere;184836;AutóPont
+146;AAA-026;2025-12-04;Klímaszerviz;198625;AutoMax
+147;AAA-027;2026-07-15;Futómű beállítás;212414;GyorsSzerviz
+148;AAA-028;2027-02-26;Szűrőcsere;226203;KerékMester
+149;AAA-029;2024-09-09;Motor diagnosztika;19992;Prémium Autó
+150;AAA-030;2025-04-20;Átvizsgálás;33781;MárkaSzerviz
+151;AAA-031;2026-11-03;Olajcsere;47570;Városi Szerviz
+152;AAA-032;2027-06-14;Fékellenőrzés;61359;AutóPont
+153;AAA-033;2024-01-25;Gumicsere;75148;AutoMax
+154;AAA-034;2025-08-08;Műszaki vizsga;88937;GyorsSzerviz
+155;AAA-035;2026-03-19;Akkumulátor csere;102726;KerékMester
+156;AAA-036;2027-10-02;Klímaszerviz;116515;Prémium Autó
+157;AAA-037;2024-05-13;Futómű beállítás;130304;MárkaSzerviz
+158;AAA-038;2025-12-24;Szűrőcsere;144093;Városi Szerviz
+159;AAA-039;2026-07-07;Motor diagnosztika;157882;AutóPont
+160;AAA-040;2027-02-18;Átvizsgálás;171671;AutoMax
+161;AAA-041;2024-09-01;Olajcsere;185460;GyorsSzerviz
+162;AAA-042;2025-04-12;Fékellenőrzés;199249;KerékMester
+163;AAA-043;2026-11-23;Gumicsere;213038;Prémium Autó
+164;AAA-044;2027-06-06;Műszaki vizsga;226827;MárkaSzerviz
+165;AAA-045;2024-01-17;Akkumulátor csere;20616;Városi Szerviz
+166;AAA-046;2025-08-28;Klímaszerviz;34405;AutóPont
+167;AAA-047;2026-03-11;Futómű beállítás;48194;AutoMax
+168;AAA-048;2027-10-22;Szűrőcsere;61983;GyorsSzerviz
+169;AAA-049;2024-05-05;Motor diagnosztika;75772;KerékMester
+170;AAA-050;2025-12-16;Átvizsgálás;89561;Prémium Autó
+171;AAA-051;2026-07-27;Olajcsere;103350;MárkaSzerviz
+172;AAA-052;2027-02-10;Fékellenőrzés;117139;Városi Szerviz
+173;AAA-053;2024-09-21;Gumicsere;130928;AutóPont
+174;AAA-054;2025-04-04;Műszaki vizsga;144717;AutoMax
+175;AAA-055;2026-11-15;Akkumulátor csere;158506;GyorsSzerviz
+176;AAA-056;2027-06-26;Klímaszerviz;172295;KerékMester
+177;AAA-057;2024-01-09;Futómű beállítás;186084;Prémium Autó
+178;AAA-058;2025-08-20;Szűrőcsere;199873;MárkaSzerviz
+179;AAA-059;2026-03-03;Motor diagnosztika;213662;Városi Szerviz
+180;AAA-060;2027-10-14;Átvizsgálás;227451;AutóPont
+181;AAA-061;2024-05-25;Olajcsere;21240;AutoMax
+182;AAA-062;2025-12-08;Fékellenőrzés;35029;GyorsSzerviz
+183;AAA-063;2026-07-19;Gumicsere;48818;KerékMester
+184;AAA-064;2027-02-02;Műszaki vizsga;62607;Prémium Autó
+185;AAA-065;2024-09-13;Akkumulátor csere;76396;MárkaSzerviz
+186;AAA-066;2025-04-24;Klímaszerviz;90185;Városi Szerviz
+187;AAA-067;2026-11-07;Futómű beállítás;103974;AutóPont
+188;AAA-068;2027-06-18;Szűrőcsere;117763;AutoMax
+189;AAA-069;2024-01-01;Motor diagnosztika;131552;GyorsSzerviz
+190;AAA-070;2025-08-12;Átvizsgálás;145341;KerékMester
+191;AAA-071;2026-03-23;Olajcsere;159130;Prémium Autó
+192;AAA-072;2027-10-06;Fékellenőrzés;172919;MárkaSzerviz
+193;AAA-073;2024-05-17;Gumicsere;186708;Városi Szerviz
+194;AAA-074;2025-12-28;Műszaki vizsga;200497;AutóPont
+195;AAA-075;2026-07-11;Akkumulátor csere;214286;AutoMax
+196;AAA-076;2027-02-22;Klímaszerviz;228075;GyorsSzerviz
+197;AAA-077;2024-09-05;Futómű beállítás;21864;KerékMester
+198;AAA-078;2025-04-16;Szűrőcsere;35653;Prémium Autó
+199;AAA-079;2026-11-27;Motor diagnosztika;49442;MárkaSzerviz
+200;AAA-080;2027-06-10;Átvizsgálás;63231;Városi Szerviz
+201;AAA-081;2024-01-21;Olajcsere;77020;AutóPont
+202;AAA-082;2025-08-04;Fékellenőrzés;90809;AutoMax
+203;AAA-083;2026-03-15;Gumicsere;104598;GyorsSzerviz
+204;AAA-084;2027-10-26;Műszaki vizsga;118387;KerékMester
+205;AAA-085;2024-05-09;Akkumulátor csere;132176;Prémium Autó
+206;AAA-086;2025-12-20;Klímaszerviz;145965;MárkaSzerviz
+207;AAA-087;2026-07-03;Futómű beállítás;159754;Városi Szerviz
+208;AAA-088;2027-02-14;Szűrőcsere;173543;AutóPont
+209;AAA-089;2024-09-25;Motor diagnosztika;187332;AutoMax
+210;AAA-090;2025-04-08;Átvizsgálás;201121;GyorsSzerviz
+211;AAA-091;2026-11-19;Olajcsere;214910;KerékMester
+212;AAA-092;2027-06-02;Fékellenőrzés;228699;Prémium Autó
+213;AAA-093;2024-01-13;Gumicsere;22488;MárkaSzerviz
+214;AAA-094;2025-08-24;Műszaki vizsga;36277;Városi Szerviz
+215;AAA-095;2026-03-07;Akkumulátor csere;50066;AutóPont
+216;AAA-096;2027-10-18;Klímaszerviz;63855;AutoMax
+217;AAA-097;2024-05-01;Futómű beállítás;77644;GyorsSzerviz
+218;AAA-098;2025-12-12;Szűrőcsere;91433;KerékMester
+219;AAA-099;2026-07-23;Motor diagnosztika;105222;Prémium Autó
+220;AAA-100;2027-02-06;Átvizsgálás;119011;MárkaSzerviz
