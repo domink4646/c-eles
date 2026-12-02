@@ -1,0 +1,7 @@
+D:\C#\inheritancev1\bin\Debug\inheritancev1.exe.config
+D:\C#\inheritancev1\bin\Debug\inheritancev1.exe
+D:\C#\inheritancev1\bin\Debug\inheritancev1.pdb
+D:\C#\inheritancev1\obj\Debug\inheritancev1.csproj.AssemblyReference.cache
+D:\C#\inheritancev1\obj\Debug\inheritancev1.csproj.CoreCompileInputs.cache
+D:\C#\inheritancev1\obj\Debug\inheritancev1.exe
+D:\C#\inheritancev1\obj\Debug\inheritancev1.pdb
